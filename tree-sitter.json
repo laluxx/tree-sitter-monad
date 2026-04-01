@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "monad",
+      "camelcase": "Monad",
+      "title": "Monad",
+      "scope": "source.monad",
+      "file-types": [
+        ".mon"
+      ],
+      "injection-regex": "^monad$",
+      "class-name": "TreeSitterMonad"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Tree sitter grammar for the Monad programming language",
+    "authors": [
+      {
+        "name": "Laluxx",
+        "email": "lorenzoaddamo10@gmail.com",
+        "url": "https://github.com/laluxx"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/laluxx/tree-sitter-monad"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}

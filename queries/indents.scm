@@ -1,0 +1,16 @@
+[
+  (function_definition)
+  (variable_definition)
+  (lambda_expression)
+  (match_expression)
+  (match_arm)
+  (let_expression)
+  (if_expression)
+  (cond_expression)
+  (begin_expression)
+  (when_expression)
+  (unless_expression)
+  (asm_expression)
+  (layout_expression)
+  (call_expression)
+] @indent
